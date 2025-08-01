@@ -1,0 +1,15 @@
+<view
+  class="t-class loading-content {{position}}"
+  style="visibility: {{(position === 'static' || noMask) ? 'hidden' : 'visible'}}; background-color: {{backgroundColor}};"
+>
+
+	<t-loading
+	 t-class="loading"
+	 theme="{{type}}"
+	 layout="{{vertical}}"
+	 size="{{size}}"
+	>
+		<slot/>
+	</t-loading>
+</view>
+
